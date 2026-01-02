@@ -491,40 +491,40 @@ const CampaignDetail = () => {
                                                 <div style={{ marginBottom: '1rem' }}>
                                                     <strong style={{ display: 'block', marginBottom: '0.75rem', fontSize: '0.9rem' }}>📊 Engagement Metrics:</strong>
                                                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(100px, 1fr))', gap: '0.75rem' }}>
-                                                        {proof.views > 0 && (
+                                                        {(proof.views || 0) > 0 && (
                                                             <div style={{ textAlign: 'center', padding: '0.5rem', background: 'rgba(255,255,255,0.05)', borderRadius: '8px' }}>
                                                                 <div style={{ fontSize: '1.2rem', fontWeight: '600', color: '#3498db' }}>
-                                                                    {proof.views.toLocaleString()}
+                                                                    {(proof.views || 0).toLocaleString()}
                                                                 </div>
                                                                 <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginTop: '0.25rem' }}>
                                                                     👁️ Views
                                                                 </div>
                                                             </div>
                                                         )}
-                                                        {proof.likes > 0 && (
+                                                        {(proof.likes || 0) > 0 && (
                                                             <div style={{ textAlign: 'center', padding: '0.5rem', background: 'rgba(255,255,255,0.05)', borderRadius: '8px' }}>
                                                                 <div style={{ fontSize: '1.2rem', fontWeight: '600', color: '#e74c3c' }}>
-                                                                    {proof.likes.toLocaleString()}
+                                                                    {(proof.likes || 0).toLocaleString()}
                                                                 </div>
                                                                 <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginTop: '0.25rem' }}>
                                                                     ❤️ Likes
                                                                 </div>
                                                             </div>
                                                         )}
-                                                        {proof.comments > 0 && (
+                                                        {(proof.comments || 0) > 0 && (
                                                             <div style={{ textAlign: 'center', padding: '0.5rem', background: 'rgba(255,255,255,0.05)', borderRadius: '8px' }}>
                                                                 <div style={{ fontSize: '1.2rem', fontWeight: '600', color: '#27ae60' }}>
-                                                                    {proof.comments.toLocaleString()}
+                                                                    {(proof.comments || 0).toLocaleString()}
                                                                 </div>
                                                                 <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginTop: '0.25rem' }}>
                                                                     💬 Comments
                                                                 </div>
                                                             </div>
                                                         )}
-                                                        {proof.shares > 0 && (
+                                                        {(proof.shares || 0) > 0 && (
                                                             <div style={{ textAlign: 'center', padding: '0.5rem', background: 'rgba(255,255,255,0.05)', borderRadius: '8px' }}>
                                                                 <div style={{ fontSize: '1.2rem', fontWeight: '600', color: '#f39c12' }}>
-                                                                    {proof.shares.toLocaleString()}
+                                                                    {(proof.shares || 0).toLocaleString()}
                                                                 </div>
                                                                 <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginTop: '0.25rem' }}>
                                                                     🔄 Shares
