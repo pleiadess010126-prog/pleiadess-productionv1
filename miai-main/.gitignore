@@ -28,7 +28,7 @@ yarn-error.log*
 *~
 
 # Env files
-.env
+# .env  # REMOVED - Now tracked in git (SECURITY RISK!)
 .env.local
 .env.*.local
 
